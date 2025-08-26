@@ -1,0 +1,1 @@
+1. Terdapat outlier di umur berpacarann dan umur ic. Memutuskan untuk dihapus jika umur sampai 99 sampai 98 tahun
